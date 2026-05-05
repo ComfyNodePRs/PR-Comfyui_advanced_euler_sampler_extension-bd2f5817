@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-  { name = "licyk" }
+  { name = "azazeal04" }
 ]
 keywords = ["ComfyUI", "custom-nodes", "sampler", "k-diffusion", "stable-diffusion"]
 classifiers = [
@@ -24,13 +24,6 @@ dependencies = [
   "torch",
   "tqdm"
 ]
-
-[tool.setuptools]
-py-modules = ["__init__"]
-include-package-data = true
-
-[tool.setuptools.package-data]
-"" = ["scripts/*.py", "img/*.jpg"]
 
 [project.urls]
 "Homepage" = "https://github.com/azazeal04/Comfyui_advanced_euler_sampler_extension"
