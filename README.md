@@ -1,6 +1,6 @@
 # ComfyUI Advanced Euler Sampler Pack
 
-This repository is now structured as a **ComfyUI custom node pack** that registers additional samplers at ComfyUI startup.
+This repository is from https://github.com/licyk/advanced_euler_sampler_extension and now structured as a **ComfyUI custom node pack** that registers additional samplers at ComfyUI startup.
 
 ## Included samplers
 
